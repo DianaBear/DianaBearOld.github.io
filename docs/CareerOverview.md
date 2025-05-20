@@ -156,7 +156,7 @@
     <!-- Header -->
     <header class="header">
         <h1>Career Overview 👩🏻‍💻</h1>
-        <p>A snapshot of my professional journey, skills, and future aspirations.</p>
+        <p>A snapshot of my professional journey and skills.</p>
     </header>
 
     <!-- Content Section -->
@@ -173,14 +173,12 @@
 
         <h2>Technical Skills</h2>
         <ul>
-            <li>Programming: C, C++, Python, Java, and R</li>
+            <li>Programming: C, C++, Python, Java, SQL, and R</li>
             <li>Software Tools: Linux, Microsoft Access, Postman</li>
             <li>Certifications: MOS, Postman API Fundamentals, SkillsUp JavaScript</li>
             <li>Web Development: Jekyll, GitHub Pages</li>
         </ul>
 
-        <h2>Future Aspirations</h2>
-        <p>I am passionate about expanding my expertise in software engineering, cybersecurity, and cloud technologies. I aim to contribute to innovative solutions that improve technology accessibility and efficiency.</p>
 
         <h2>Learn More</h2>
         <p><a href="https://www.linkedin.com/in/dianabear/" class="cta">Visit My Linkedin</a></p>
