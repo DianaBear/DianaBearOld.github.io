@@ -22,7 +22,7 @@
 
         <h3>Coursework & Projects</h3>
         <div class="resume-item">
-            <strong>Courses:</strong> Web Site Design, Intro to Programming Logic, C Programming, Microcomputer Applications, Algorithms and Data Structures, Computer Science, Discrete Structures for Computing, Computer Ethics and Society, Problem Solving with Office Apps, Computer Science II, Software Development Foundations, Computer Organization.
+            <strong>Courses:</strong> Web Site Design, Intro to Programming Logic, C Programming, Microcomputer Applications, Algorithms and Data Structures, Computer Science, Discrete Structures for Computing, Computer Ethics and Society, Problem Solving with Office Apps, Computer Science II, Software Development Foundations, Human and Computer Interaction, Database Management Systems, Introduction to Operating Systems, Networks and Network programming, and Computer Organization.
         </div>
         <div class="resume-item">
             <strong>Projects Built in C++:</strong>
@@ -55,7 +55,12 @@
                 <li>Built a semi-automated accounting expense balancing tool to streamline tracking of costs.</li>
             </ul>
         </div>
-
+        <div class="resume-item">
+            <strong>IT Site Intern at Vertiv</strong>  
+            <ul>
+                <li>I’m an IT Site Intern at Vertiv, where I support onsite infrastructure and gain hands on experience in IT operations. This includes exposure to enterprise systems, cloud infrastructure, and day-to-day technical support at a global technology company.</li>
+            </ul>
+        </div>
         <h3>Skills</h3>
         <div class="resume-item skills">
             <ul>
