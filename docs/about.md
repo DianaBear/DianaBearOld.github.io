@@ -153,8 +153,8 @@
     </section>
 
 <section class="about">
-        <h2>📚Books That Changed My Perspective on Technology📚</h2>
-        <h3>Artificial Unintelligence</em> by Meredith Broussard</h3>
+        <h2>Great Books That Changed My Perspective on Computer Science</h2>
+        <h3><em>Artificial Unintelligence</em> by Meredith Broussard</h3>
         <p>TThis book challenged the idea that technology is objective. It made me think critically about how computers often fail to understand the complexities of real world problems, especially when it comes to people and social issues.</p>
 
         <h3><em>Weapons of Math Destruction</em> by Cathy O’Neil</h3>
