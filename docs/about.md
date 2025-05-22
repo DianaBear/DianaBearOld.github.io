@@ -152,6 +152,16 @@
         <p>My goal is to become a Cybersecurity Analyst, using my skills to protect systems and secure data in an increasingly digital world. While that’s my main focus, I’m also exploring different areas of computer science to find what excites me most. Whether it’s diving into AI, analyzing cybersecurity threats, or experimenting with software development, I see this exploration as a way to grow both personally and professionally. I’m driven by a passion for learning, adapting, and making a meaningful impact in the ever-changing tech industry.</p>
     </section>
 
+<section class="about">
+        <h2>📚Books That Changed My Perspective on Technology📚</h2>
+        <h3>Artificial Unintelligence</em> by Meredith Broussard</h3>
+        <p>TThis book challenged the idea that technology is objective. It made me think critically about how computers often fail to understand the complexities of real world problems, especially when it comes to people and social issues.</p>
+
+        <h3><em>Weapons of Math Destruction</em> by Cathy O’Neil</h3>
+        <p>This book explores how algorithms can reinforce inequality at scale. It pushed me to think more deeply about the ethical impact of data driven systems, especially in areas like education, policing, and finance.</p>
+
+    </section>
+
     <!-- Contact Section -->
     <section class="contact">
         <h2>Contact Me</h2>

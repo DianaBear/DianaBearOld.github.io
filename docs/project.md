@@ -121,16 +121,13 @@
     <!-- Projects Section -->
     <section class="projects" id="projects">
         <h2>Checkers Game Project</h2>
-        <p>This project is a checkers game built using [language/framework]. Below is a screenshot of the code:</p>
-        <img src="images/checkers_code.png" alt="Checkers Project Code Snippet">
+        <p>This project is a checkers game built using [language/framework].</p>
 
         <h2>Data Science Project (Python)</h2>
-        <p>This project uses IPEDS data to analyze the number of men and women in computer science nationally and at Clemson University. Below is a screenshot of the code:</p>
-        <img src="CodeSnippets/womenCPSC code snippet.png" alt="Data Science Project Code Snippet">
+        <p>This project uses IPEDS data to analyze the number of men and women in computer science nationally and at Clemson University.</p>
 
         <h2>US vs. France Government Comparison (R)</h2>
-        <p>This project compares the US and French governments using R. Below is a screenshot of the code:</p>
-        <img src="CodeSnippets/R code snippet.png" alt="US vs France Code Snippet">
+        <p>This project compares the US and French governments using R.</p>
 
         <!-- Add more project sections as needed -->
 
@@ -138,29 +135,22 @@
         <p>This is my personal website built using Jekyll and hosted on GitHub Pages. This website is the final version of my project!</p>
 
         <h2>Microservices Project: Spotify API (API Development)</h2>
-        <p>This project involves integrating with the Spotify API to retrieve and display information. This API creates a personalized playlist, adds prespecified songs to playlist, and retrieves user data. Below are some screenshots of the API specification and the data retrieved from the API:</p>
-        <img src="CodeSnippets/code example api spot.png" alt="Microservices API Screensho1">
-        <img src="CodeSnippets/GetsPostStructure.png" alt="Microservices API Screenshot2">
-        <img src="CodeSnippets/SuccessfullyCreatedPlaylist.png" alt="Microservices API Screenshot3">
+        <p>This project involves integrating with the Spotify API to retrieve and display information. This API creates a personalized playlist, adds prespecified songs to playlist, and retrieves user data.</p>
 
 
         <h2>TigerChow Postman API</h2>
-        <p>This project involves creating and testing the API specifications for the TigerChow application using Postman. The goal is to define, test, and document the API endpoints to ensure seamless integration between the backend and frontend of the application. Below is a screenshot of the API specifications and test results in Postman:</p>
-        <img src="CodeSnippets/tigerchowaccts.png" alt="Postman Collections Screenshot">
-        <img src="CodeSnippets/tigerchownotifs.png" alt="Postman Collections Screenshot">
+        <p>This project involves creating and testing the API specifications for the TigerChow application using Postman. The goal is to define, test, and document the API endpoints to ensure seamless integration between the backend and frontend of the application.</p>
+
 
         <h2>Typing Game (Python)</h2>
-        <p>This project started as a tool to help me study and review notes through typing practice. The game allows you to paste in custom text, like lecture notes or study material, and it helps you type them accurately and quickly. Over time, the game was enhanced to support typing practice with song lyrics, turning it into a fun and engaging way to practice typing skills while listening to your favorite music. Below is a screenshot of the game:</p>
-        <img src="CodeSnippets/DianaBear typing game.png" alt="Typing Game Code Snippet">
+        <p>This project started as a tool to help me study and review notes through typing practice. The game allows you to paste in custom text, like lecture notes or study material, and it helps you type them accurately and quickly. Over time, the game was enhanced to support typing practice with song lyrics, turning it into a fun and engaging way to practice typing skills while listening to your favorite music.</p>
 
 
         <h2>Stack Implementation with Design Patterns</h2>
-        <p>This project involved implementing a stack data structure with different design patterns (Factory, Singleton, etc.). Below is a screenshot of the code:</p>
-        <img src="CodeSnippets/stack_design_patterns.png" alt="Stack with Design Patterns Code Snippet">
+        <p>This project involved implementing a stack data structure with different design patterns (Factory, Singleton, etc.).</p>
 
         <h2>SDLC and Agile Methodology Project</h2>
-        <p>During the tigerChow project, we focused on the Software Development Life Cycle (SDLC) and Agile methodologies. My group voted for me to be the Scrum Master, so I was in charge of keeping Trello updated and setting up dates. Below is a screenshot of the Agile Kanban board and project progress:</p>
-        <img src="CodeSnippets/trello.png" alt="Agile Kanban Board Screenshot">
+        <p>During the tigerChow project, we focused on the Software Development Life Cycle (SDLC) and Agile methodologies. My group voted for me to be the Scrum Master, so I was in charge of keeping Trello updated and setting up dates.</p>
     </section>
 
 <footer class="footer">
