@@ -1,4 +1,4 @@
-<!-- <!DOCTYPE html> -->
+<!-- <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -160,6 +160,192 @@
             <a href="about.html">About</a> |  
             <a href="CareerOverview.html">Career</a> | 
             <a href="Resume.html">Resume</a> |
+        </div>
+    </footer>
+
+</body>
+</html> -->
+
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects | Diana Barakat</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #F2F3F2;
+            color: #333;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background: #D6B3E1;
+            border-bottom: 5px solid #F66733;
+            color: white;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            padding: 0;
+        }
+
+        .nav-links li {
+            display: inline;
+        }
+
+        .nav-links li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px;
+        }
+
+        .nav-links li a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: #D6B3E1;
+            color: white;
+            padding: 80px 20px;
+            border-bottom: 5px solid #F66733;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+        }
+
+        .cta {
+            display: inline-block;
+            padding: 12px 24px;
+            background: white;
+            color: #F66733;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .cta:hover {
+            background: rgb(168, 7, 255); 
+            color: #333;
+        }
+
+        /* Projects Section */
+        .projects {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+            background-color: #f7f7f7;
+        }
+
+        .projects h2 {
+            color: #6a4c9c;
+            margin-top: 30px;
+        }
+
+        /* Styling for images */
+        img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        /* Footer */
+        .footer {
+            padding: 20px;
+            background-color: #D6B3E1;
+            text-align: center;
+            color: white;
+        }
+
+        .footer-links {
+            margin-top: 10px;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 10px;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">👩🏻‍💻 Diana Barakat</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <h1>My Projects 👩🏻‍💻</h1>
+        <p>Explore a selection of projects highlighting my skills in programming, data analysis, and IT development.</p>
+    </header>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <h2>Checkers Game</h2>
+        <p>A fully functional checkers game built in C++. Implemented game logic, player turns, and win conditions.</p>
+
+        <h2>Gender Gap in Computer Science (Python)</h2>
+        <p>Data science project analyzing 10+ years of IPEDS data to visualize gender disparities in CS enrollment nationally and at Clemson University.</p>
+
+        <h2>US vs. France Government Comparison (R)</h2>
+        <p>Comparative analysis of US and French government structures using R for data visualization and statistical insights.</p>
+
+        <h2>Personal Website (Jekyll + GitHub Pages)</h2>
+        <p>Designed and developed this personal website using Jekyll, HTML, and CSS, hosted on GitHub Pages.</p>
+
+        <h2>Spotify API Integration (Microservices / API Development)</h2>
+        <p>Developed a microservices-based application integrating with the Spotify API to create personalized playlists, manage user songs, and retrieve user data.</p>
+
+        <h2>TigerChow API (Postman)</h2>
+        <p>Created and tested API specifications for the TigerChow application using Postman, ensuring proper backend-frontend integration and endpoint functionality.</p>
+
+        <h2>Typing Game (Python)</h2>
+        <p>Customizable typing game to practice accuracy and speed. Supports input of study notes or song lyrics, turning practice into an engaging learning tool.</p>
+
+        <h2>Stack Implementation with Design Patterns</h2>
+        <p>Implemented a stack data structure in C++ using design patterns such as Factory and Singleton for maintainable and scalable code.</p>
+
+        <h2>SDLC and Agile Methodology Project</h2>
+        <p>Served as Scrum Master during the TigerChow project. Managed Trello boards, coordinated sprints, and applied Agile and SDLC principles to guide development.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Last updated 2025 by DianaBarakat | Clemson University</p>
+        <div class="footer-links">
+            <a href="index.html">Home</a> |
+            <a href="about.html">About</a> |  
+            <a href="CareerOverview.html">Career</a> | 
+            <a href="Resume.html">Resume</a>
         </div>
     </footer>
 

@@ -1,4 +1,4 @@
-
+<!-- 
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -187,6 +187,196 @@
     <!-- Footer -->
     <footer class="footer">
         <p> Last updated 2025 by DianaBear | Clemson University</p>
+        <div class="footer-links">
+            <a href="index.html">Home</a> |
+            <a href="project.html">Projects</a> |  
+            <a href="about.html">About</a> | 
+            <a href="Resume.html">Resume</a>
+        </div>
+    </footer>
+
+</body>
+</html> -->
+
+
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Overview | Diana Barakat</title>
+    
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #F2F3F2;
+            color: #333;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background: #D6B3E1; /* Lilac Purple */
+            border-bottom: 5px solid #F66733; /* Orange Strip */
+            color: white;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            padding: 0;
+        }
+
+        .nav-links li {
+            display: inline;
+        }
+
+        .nav-links li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px;
+        }
+
+        .nav-links li a:hover {
+            text-decoration: underline;
+        }
+
+        /* Header Section */
+        .header {
+            background: #D6B3E1;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+            border-bottom: 5px solid #F66733;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+        }
+
+        .header p {
+            font-size: 1.3rem;
+        }
+
+        .cta {
+            display: inline-block;
+            padding: 12px 24px;
+            background: white;
+            color: #F66733;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .cta:hover {
+            background: rgb(168, 7, 255); 
+            color: #333;
+        }
+
+        /* Content Section */
+        .content {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .content h2 {
+            color: #6a4c9c;
+            margin-top: 30px;
+        }
+
+        .content ul {
+            list-style-type: disc;
+            margin-left: 20px;
+        }
+
+        /* Footer */
+        .footer {
+            padding: 20px;
+            background-color: #D6B3E1;
+            text-align: center;
+            color: white;
+        }
+
+        .footer-links {
+            margin-top: 10px;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 10px;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">👩🏻‍💻 Diana Barakat</div>
+    </nav>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Career Overview 👩🏻‍💻</h1>
+        <p>A snapshot of my professional journey, technical expertise, and cybersecurity focus.</p>
+    </header>
+
+    <!-- Content Section -->
+    <section class="content">
+        <h2>Professional Journey</h2>
+        <p>
+            My career path combines finance, IT support, and cybersecurity-focused experiences. Through internships,
+            research, and hands-on projects, I have developed skills in system administration, network security,
+            software development, and secure IT operations.
+        </p>
+
+        <h2>Work Experience</h2>
+        <ul>
+            <li><strong>IT Site Support Intern</strong> – Vertiv, Anderson, SC (Summer 2025): Managed workstation deployments, supported enterprise systems, and resolved technical support tickets.</li>
+            <li><strong>Finance Specialist</strong> – A&H Auto Sales, Greenville, SC (2019 – 2023): Maintained financial records, streamlined bookkeeping, and improved reporting processes.</li>
+            <li><strong>Financial Assistant</strong> – SB Trucking (2020 – 2025): Supported tax submissions, automated accounting processes, and tracked expenses efficiently.</li>
+        </ul>
+
+        <h2>Technical Skills</h2>
+        <ul>
+            <li><strong>Programming:</strong> C, C++, Python, Java, SQL, R</li>
+            <li><strong>IT & Security Tools:</strong> Linux, Windows, ServiceNow, Microsoft Access, Postman</li>
+            <li><strong>Certifications:</strong> Microsoft Office Specialist (MOS), Postman API Fundamentals, SkillsUp JavaScript</li>
+            <li><strong>Web Development:</strong> GitHub Pages, HTML, CSS, Jekyll</li>
+        </ul>
+
+        <h2>Career Goals</h2>
+        <p>
+            I aim to build a career in cybersecurity or IT, focusing on securing systems, networks, and data while
+            supporting efficient IT operations. I am committed to developing my skills in security, system analysis,
+            and risk management to contribute to technology-driven organizations.
+        </p>
+
+        <h2>Learn More</h2>
+        <p>
+            <a href="https://www.linkedin.com/in/dianabear/" class="cta" target="_blank">Visit My LinkedIn</a>
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Last updated 2025 by DianaBarakat | Clemson University</p>
         <div class="footer-links">
             <a href="index.html">Home</a> |
             <a href="project.html">Projects</a> |  

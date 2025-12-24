@@ -1,4 +1,4 @@
-<!-- Resume Section -->
+<!-- Resume Section
 <section class="resume">
     <h2>Resume</h2>
     <div class="resume-container">
@@ -129,4 +129,118 @@
     .resume-item a:hover {
         text-decoration: underline;
     }
-</style>
+</style> -->
+
+
+
+<!-- Resume Section -->
+<section class="resume">
+    <h2>Resume</h2>
+    <div class="resume-container">
+        <div class="resume-header">
+            <h3>Diana Barakat</h3>
+            <p>
+                Email:
+                <a href="mailto:barakat.diana27@gmail.com">barakat.diana27@gmail.com</a>
+                | Phone: (864) 367-2757
+            </p>
+            <p>
+                LinkedIn:
+                <a href="https://www.linkedin.com/in/dianabear/" target="_blank">
+                    www.linkedin.com/in/dianabear
+                </a>
+            </p>
+        </div>
+
+        <h3>Education</h3>
+        <div class="resume-item">
+            <strong>Clemson University</strong> – Clemson, SC
+            <p>B.S. in Computer Information Systems | Minor in Cybersecurity</p>
+            <p>August 2023 – May 2026</p>
+        </div>
+
+        <h3>Projects</h3>
+        <div class="resume-item">
+            <strong>Palmetto Blooms – Hackathon Project</strong> (Fall 2025)
+            <ul>
+                <li>Developed a mobile app to identify bloom stages and flag early pest risks.</li>
+                <li>Designed UI flow and integrated environmental inputs to improve classification accuracy.</li>
+            </ul>
+        </div>
+
+        <div class="resume-item">
+            <strong>Skincare App – Personalized Routine Tracker</strong> (2025)
+            <ul>
+                <li>Built a quiz-based skin type assessment and recommendation engine.</li>
+                <li>Created mobile-friendly routine logging and progress tracking features.</li>
+            </ul>
+        </div>
+
+        <div class="resume-item">
+            <strong>Gender Gap in Computer Science – Independent Research</strong> (Spring 2025)
+            <ul>
+                <li>Analyzed 10+ years of IPEDS data (50k+ points) to visualize gender disparities in CS.</li>
+                <li>Connected findings to diversity and inclusion challenges in computing.</li>
+            </ul>
+        </div>
+
+        <div class="resume-item">
+            <strong>Weather Prediction Using Machine Learning</strong> (Summer 2024)
+            <ul>
+                <li>Compiled 100 years of Greenville weather data.</li>
+                <li>Trained Linear Regression and Random Forest models in Python.</li>
+                <li>Achieved a 12–18% improvement over baseline accuracy.</li>
+            </ul>
+        </div>
+
+        <h3>Experience</h3>
+        <div class="resume-item">
+            <strong>Undergraduate Researcher – Clemson University</strong>
+            <p>2023 – Present</p>
+            <ul>
+                <li>Researched humanoid robotics, software privacy and compliance (GDPR, FERPA, HIPAA).</li>
+                <li>Worked on quantum error correction for topological qubits.</li>
+            </ul>
+        </div>
+
+        <div class="resume-item">
+            <strong>IT Onsite Support Intern – Vertiv</strong> – Anderson, SC
+            <p>Summer 2025</p>
+            <ul>
+                <li>Built and refreshed 60+ workstations and performed imaging/deployment prep.</li>
+                <li>Configured onboarding setups for new associates.</li>
+                <li>Resolved 100+ support tickets using ServiceNow.</li>
+            </ul>
+        </div>
+
+        <div class="resume-item">
+            <strong>Finance Specialist – A&amp;H Auto Sales</strong> – Greenville, SC
+            <ul>
+                <li>Managed accounts payable and receivable.</li>
+                <li>Maintained accurate financial records and streamlined bookkeeping processes.</li>
+            </ul>
+        </div>
+
+        <h3>Leadership &amp; Affiliations</h3>
+        <div class="resume-item">
+            ACM • Society of Women Engineers (SWE) • Order of the Engineer • Clemson AIS • Clemson AI Club •
+            College Loops • Clemson Cyber • IEEE Student Branch • CUHackit (Member &amp; Mentor)
+        </div>
+
+        <h3>Technical Skills</h3>
+        <div class="resume-item skills">
+            <ul>
+                <li><strong>Languages:</strong> Python, C, C++, Java, R, SQL</li>
+                <li><strong>Tools:</strong> ServiceNow, Microsoft Access, Microsoft Office (MOS Certified)</li>
+                <li><strong>Operating Systems:</strong> macOS, Windows, Linux</li>
+            </ul>
+        </div>
+
+        <h3>Languages</h3>
+        <div class="resume-item">
+            <ul>
+                <li>English, Arabic, Spanish</li>
+            </ul>
+        </div>
+    </div>
+</section>
